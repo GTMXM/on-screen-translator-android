@@ -21,8 +21,6 @@
 
 يتطلب Android 8.0 (API 26) أو أحدث. ملف APK الحالي يدعم معمارية `arm64-v8a`.
 
-**عن الإصدار 1.0:** APK مبني بإعداد Release من ملفات المصدر الحالية نفسها التي أُنتجت منها نسخة الهاتف 1.0، دون تعديل وظائف التطبيق. ليس الملف نفسه بايتًا ببايت؛ إنه موقّع كتطبيق Release وغير قابل للتصحيح.
-
 ### لقطات من التطبيق
 
 | الشاشة الرئيسية | ترجمة النص والصوت والكاميرا |
@@ -63,8 +61,6 @@ Screen Translator is a free Android app for translating on-screen text, with scr
 3. Open the app and grant permissions when using the related features, such as display over other apps and screen capture. Camera and microphone permissions are needed only for those translation modes.
 
 Requires Android 8.0 (API 26) or later. The current APK supports `arm64-v8a` devices.
-
-**About version 1.0:** This APK is a Release build made from the same current source files as the phone's version 1.0, with no app functionality changes. It is not byte-for-byte the same APK; it is signed as a non-debuggable Release build.
 
 ### Screenshots
 
