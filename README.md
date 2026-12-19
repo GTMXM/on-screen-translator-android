@@ -29,6 +29,32 @@
 - إرسال بلاغ عن مشكلة أو اقتراح تحسين من داخل التطبيق، اختيارياً.
 - مجاني، بلا إعلانات أو مشتريات أو اشتراكات، ولا يتطلب إنشاء حساب.
 
+### محركات الترجمة واللغات
+
+- **7 محركات ترجمة عبر الإنترنت** تختار منها ما يناسبك: Lara Translate (AI)، وBing Translator، وGoogle Translate، وAlibaba Translate، وYandex Translate، وMyMemory Translated، وReverso Translate.
+- **التبديل التلقائي بين المحركات:** رتّب الأولوية وينتقل التطبيق تلقائياً للمحرك التالي عند تعثّر المحرك النشط، مع زر لاختبار جميع المحركات.
+- **ذكاء اصطناعي بمفتاحك الخاص:** استخدم مفتاح API الخاص بك مع Gemini أو Groq أو NVIDIA NIM أو OpenRouter أو Cohere، مع حفظ المفتاح واختباره من داخل التطبيق.
+- **23 لغة ترجمة:** العربية، الإنجليزية، الفرنسية، الإسبانية، الألمانية، الإيطالية، البرتغالية، التركية، الإندونيسية، الهولندية، البولندية، الرومانية، السويدية، التشيكية، الدنماركية، الفنلندية، الهنغارية، النرويجية (بوكمول)، السلوفاكية، الصينية، اليابانية، الكورية، الروسية. بحث بالاسم أو الرمز وتبديل فوري بين لغة المصدر ولغة الترجمة، وواجهة التطبيق باللغات نفسها أو لغة النظام، بسمة تلقائية أو فاتحة أو داكنة.
+- **أوضاع ترجمة الشاشة:** ملء الشاشة بزجاج ضبابي متكيّف، وملء الشاشة التلقائي (داكن تقليدي، عتامة 100%، تحديث كل 0.50 ثانية)، والمنطقة التلقائي المخصص للألعاب (عتامة 45%، تحديث كل 0.05 ثانية)، مع إعدادات للزر العائم وإيماءاته واختصار في لوحة الإعدادات السريعة.
+
+#### حزم اللغات دون اتصال (18 لغة + الإنجليزية)
+
+نزّل الحزم التي تحتاجها فقط، وبعدها تعمل قراءة النص والترجمة على هاتفك نفسه دون إنترنت. تعمل الإنجليزية تلقائياً مع أي لغة تنزّلها، ويمكنك البحث عن لغة وعرض المساحة المستخدمة وحذف أي حزمة في أي وقت.
+
+| اللغة | حجم الحزمة | اللغة | حجم الحزمة |
+|---|---|---|---|
+| العربية | 70MB | الإيطالية | 71MB |
+| التشيكية | 70MB | النرويجية | 43MB |
+| الدنماركية | 43MB | البولندية | 70MB |
+| الهولندية | 71MB | البرتغالية | 70MB |
+| الفنلندية | 71MB | الرومانية | 43MB |
+| الفرنسية | 71MB | السلوفاكية | 56MB |
+| الألمانية | 71MB | الإسبانية | 71MB |
+| الهنغارية | 70MB | السويدية | 43MB |
+| الإندونيسية | 42MB | التركية | 42MB |
+
+الصينية واليابانية والكورية والروسية متاحة لغاتِ ترجمة وواجهة، وليست ضمن حزم دون اتصال حالياً.
+
 ### التنزيل والتثبيت
 
 1. افتح [أحدث إصدار](https://github.com/GTMXM/on-screen-translator-android/releases/latest) ونزّل ملف APK المرفق.
@@ -91,6 +117,32 @@ This repository provides app information and a direct-install APK. It does not c
 - **On-device translation history** that you can delete item by item or clear completely in the app.
 - Optionally send a bug report or feature suggestion from within the app.
 - Free, with no ads, purchases, or subscriptions, and no account required.
+
+### Translation engines and languages
+
+- **7 online translation engines** to choose from: Lara Translate (AI), Bing Translator, Google Translate, Alibaba Translate, Yandex Translate, MyMemory Translated, and Reverso Translate.
+- **Automatic engine fallback:** set a priority order and the app switches to the next engine if the active one fails, with a button to test all engines.
+- **AI with your own key:** use your own API key with Gemini, Groq, NVIDIA NIM, OpenRouter, or Cohere, saved and tested in the app.
+- **23 translation languages:** Arabic, English, French, Spanish, German, Italian, Portuguese, Turkish, Indonesian, Dutch, Polish, Romanian, Swedish, Czech, Danish, Finnish, Hungarian, Norwegian (Bokmål), Slovak, Chinese, Japanese, Korean, and Russian. Search by name or code, swap source and target instantly, and use the app UI in the same languages or your system language, with an auto, light, or dark theme.
+- **Screen translation modes:** full screen with adaptive frosted glass, full-screen auto (classic dark, 100% opacity, 0.50s refresh), and region auto made for games (45% opacity, 0.05s refresh), plus floating-button and gesture settings and a Quick Settings tile.
+
+#### Offline language packs (18 languages + English)
+
+Download only the packs you need; afterwards text recognition and translation run on your phone without internet. English works automatically with any language you download. Search for a language, see the storage used, and delete any pack at any time.
+
+| Language | Pack size | Language | Pack size |
+|---|---|---|---|
+| Arabic | 70MB | Italian | 71MB |
+| Czech | 70MB | Norwegian | 43MB |
+| Danish | 43MB | Polish | 70MB |
+| Dutch | 71MB | Portuguese | 70MB |
+| Finnish | 71MB | Romanian | 43MB |
+| French | 71MB | Slovak | 56MB |
+| German | 71MB | Spanish | 71MB |
+| Hungarian | 70MB | Swedish | 43MB |
+| Indonesian | 42MB | Turkish | 42MB |
+
+Chinese, Japanese, Korean, and Russian are available as translation and UI languages, but are not currently part of the offline packs.
 
 ### Download and install
 
