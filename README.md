@@ -99,6 +99,10 @@
 - **بلاغات المشكلات اختيارية.** عند إرسال بلاغ، يُرسل نص الرسالة ونوعها، وقد تُرفق معلومات تشخيصية تشمل إصدار التطبيق وإصدار أندرويد ورقم API وطراز الجهاز ولغة الواجهة ووضع التقاط الشاشة. يمر البلاغ عبر Cloudflare ويُوجّه إلى المطوّر عبر بوت Telegram، وقد يبقى في محادثة المطوّر حتى يُحذف. لا تضع معلومات حساسة في البلاغ.
 - التفاصيل الكاملة في [سياسة الخصوصية باللغتين](PRIVACY-POLICY.html).
 
+### دعم المطوّر
+
+التطبيق مجاني بالكامل، والدعم اختياري. إذا أعجبك التطبيق وأردت دعم تطويره: [ادعمني على Ko-fi](https://ko-fi.com/batman9986)
+
 ### الدعم والأسئلة الشائعة
 
 - **لا يظهر الزر العائم؟** تأكد من منح إذن «الظهور فوق التطبيقات» من إعدادات أندرويد، وأن وضع توفير البطارية لا يوقف التطبيق.
@@ -203,6 +207,10 @@ Chinese, Japanese, Korean, and Russian are available as translation and UI langu
 - When you choose an **online engine or AI provider**, only the extracted or typed text is sent to the provider you selected over HTTPS. Avoid translating passwords or sensitive information this way. Optional API keys are stored encrypted locally via Android Keystore.
 - **Bug reports are optional.** If you send one, the message text and category are sent, and diagnostic details may be attached: app version, Android version and API level, device model, UI language, and screen-capture mode. Reports pass through Cloudflare and are forwarded to the developer through a Telegram bot, and may remain in the developer's conversation until deleted. Do not include sensitive information.
 - Full details are in the [bilingual privacy policy](PRIVACY-POLICY.html).
+
+### Support the developer
+
+The app is completely free, and support is optional. If you like the app and want to support its development: [Support me on Ko-fi](https://ko-fi.com/batman9986)
 
 ### Support and FAQ
 
