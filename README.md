@@ -1,6 +1,6 @@
 # مترجم الشاشة | Screen Translator
 
-**تطبيق أندرويد مجاني لترجمة ما يظهر على شاشتك.**
+**ترجمة فورية للنصوص على شاشتك**
 
 ترجم الشاشة كاملة أو منطقة محددة بزر عائم، أو ترجم النص المكتوب والصوت والنص الموجود في صور الكاميرا. يمكنك استخدام حزم اللغات دون اتصال بعد تنزيلها، أو اختيار محرك ترجمة عبر الإنترنت.
 
@@ -21,7 +21,7 @@
 
 ### المميزات
 
-- **ترجمة فوق التطبيقات والألعاب** باستخدام زر عائم، دون الحاجة إلى نسخ النص أو مغادرة ما تستخدمه.
+- **ترجمة النصوص الظاهرة على الشاشة** باستخدام زر عائم يفتح نافذة الترجمة الرئيسية.
 - ترجمة **الشاشة كاملة** أو **منطقة يحددها المستخدم**.
 - ترجمة **النص المكتوب** و**الصوت** و**النص الموجود في صور الكاميرا**.
 - **ترجمة دون اتصال** للغات التي تنزّل حزمها على الجهاز، فتعمل قراءة النص والترجمة على الهاتف نفسه.
@@ -32,11 +32,22 @@
 
 ### محركات الترجمة واللغات
 
-- **7 محركات ترجمة عبر الإنترنت** تختار منها ما يناسبك: Lara Translate (AI)، وBing Translator، وGoogle Translate، وAlibaba Translate، وYandex Translate، وMyMemory Translated، وReverso Translate.
+- **7 محركات ترجمة عبر الإنترنت** تختار منها ما يناسبك:
+  - Google Translate
+  - Bing Translator
+  - Lara Translate (AI)
+  - Alibaba Translate
+  - Yandex Translate
+  - MyMemory Translated
+  - Reverso Translate
 - **التبديل التلقائي بين المحركات:** رتّب الأولوية وينتقل التطبيق تلقائياً للمحرك التالي عند تعثّر المحرك النشط، مع زر لاختبار جميع المحركات.
 - **ذكاء اصطناعي بمفتاحك الخاص:** استخدم مفتاح API الخاص بك مع Gemini أو Groq أو NVIDIA NIM أو OpenRouter أو Cohere، مع حفظ المفتاح واختباره من داخل التطبيق.
 - **23 لغة ترجمة:** العربية، الإنجليزية، الفرنسية، الإسبانية، الألمانية، الإيطالية، البرتغالية، التركية، الإندونيسية، الهولندية، البولندية، الرومانية، السويدية، التشيكية، الدنماركية، الفنلندية، الهنغارية، النرويجية (بوكمول)، السلوفاكية، الصينية، اليابانية، الكورية، الروسية. بحث بالاسم أو الرمز وتبديل فوري بين لغة المصدر ولغة الترجمة، وواجهة التطبيق باللغات نفسها أو لغة النظام، بسمة تلقائية أو فاتحة أو داكنة.
-- **أوضاع ترجمة الشاشة:** ملء الشاشة بزجاج ضبابي متكيّف، وملء الشاشة التلقائي (داكن تقليدي، عتامة 100%، تحديث كل 0.50 ثانية)، والمنطقة التلقائي المخصص للألعاب (عتامة 45%، تحديث كل 0.05 ثانية)، مع إعدادات للزر العائم وإيماءاته واختصار في لوحة الإعدادات السريعة.
+- **أوضاع ترجمة الشاشة:**
+  - ملء الشاشة: زجاج ضبابي متكيّف تلقائياً.
+  - ملء الشاشة التلقائي: زجاج ضبابي متكيّف، وضع متوازن، تحديث كل 0.25 ثانية.
+  - المنطقة التلقائية: مظهر داكن، عتامة 45%، تحديث كل 0.05 ثانية.
+  - إعدادات للزر العائم وإيماءاته، واختصار في لوحة الإعدادات السريعة لبدء ترجمة الشاشة مباشرة.
 
 #### حزم اللغات دون اتصال (18 لغة + الإنجليزية)
 
@@ -67,13 +78,17 @@
 
 ### لقطات من التطبيق
 
-| الشاشة الرئيسية | ترجمة النص والصوت والكاميرا |
+| الشاشة الرئيسية | أوضاع ترجمة الشاشة |
 |---|---|
-| ![الشاشة الرئيسية وترجمة الشاشة](assets/screenshots/01_home_screen_translation.png) | ![أوضاع ترجمة النص والصوت والكاميرا](assets/screenshots/02_text_voice_camera_translation.png) |
+| ![الشاشة الرئيسية وترجمة الشاشة](assets/screenshots/01_home.jpg) | ![إعدادات أوضاع ترجمة الشاشة](assets/screenshots/02_modes.jpg) |
 
-| اللغات دون اتصال | الإعدادات |
+| ترجمة النص والصوت والكاميرا | الإعدادات |
 |---|---|
-| ![حزم اللغات المتاحة دون اتصال](assets/screenshots/03_free_offline_languages.png) | ![إعدادات التطبيق](assets/screenshots/04_clean_settings.png) |
+| ![ترجمة النص والصوت والكاميرا](assets/screenshots/03_text_translation.jpg) | ![إعدادات التطبيق](assets/screenshots/04_settings.jpg) |
+
+| اللغات دون اتصال | محركات الترجمة |
+|---|---|
+| ![حزم اللغات المتاحة دون اتصال](assets/screenshots/05_offline_languages.jpg) | ![محركات الترجمة عبر الإنترنت](assets/screenshots/06_engines.jpg) |
 
 ### الخصوصية باختصار
 
@@ -96,7 +111,7 @@
 
 ## English
 
-**A free Android app that translates what's on your screen.**
+**Instant translation for text on your screen**
 
 Translate the full screen or a selected region with a floating button, or translate typed text, voice, and text found in camera images. Use offline language packs after downloading them, or choose an online translation engine.
 
@@ -110,7 +125,7 @@ This repository provides app information and a direct-install APK. It does not c
 
 ### Features
 
-- **Translate over other apps and games** with a floating button, without copying text or switching apps.
+- **Translate text shown on your screen** with a floating button that opens the main translation window.
 - Translate the **full screen** or a **user-selected region**.
 - Translate **typed text**, **voice**, and **text found in camera images**.
 - **Offline translation** for language packs you download to the device, with text recognition and translation running on the phone itself.
@@ -121,11 +136,22 @@ This repository provides app information and a direct-install APK. It does not c
 
 ### Translation engines and languages
 
-- **7 online translation engines** to choose from: Lara Translate (AI), Bing Translator, Google Translate, Alibaba Translate, Yandex Translate, MyMemory Translated, and Reverso Translate.
+- **7 online translation engines** to choose from:
+  - Google Translate
+  - Bing Translator
+  - Lara Translate (AI)
+  - Alibaba Translate
+  - Yandex Translate
+  - MyMemory Translated
+  - Reverso Translate
 - **Automatic engine fallback:** set a priority order and the app switches to the next engine if the active one fails, with a button to test all engines.
 - **AI with your own key:** use your own API key with Gemini, Groq, NVIDIA NIM, OpenRouter, or Cohere, saved and tested in the app.
 - **23 translation languages:** Arabic, English, French, Spanish, German, Italian, Portuguese, Turkish, Indonesian, Dutch, Polish, Romanian, Swedish, Czech, Danish, Finnish, Hungarian, Norwegian (Bokmål), Slovak, Chinese, Japanese, Korean, and Russian. Search by name or code, swap source and target instantly, and use the app UI in the same languages or your system language, with an auto, light, or dark theme.
-- **Screen translation modes:** full screen with adaptive frosted glass, full-screen auto (classic dark, 100% opacity, 0.50s refresh), and region auto made for games (45% opacity, 0.05s refresh), plus floating-button and gesture settings and a Quick Settings tile.
+- **Screen translation modes:**
+  - Full-Screen: adaptive frosted glass.
+  - Auto Full-Screen: adaptive frosted glass, balanced, 0.25s refresh.
+  - Auto Region: dark appearance, 45% opacity, 0.05s refresh.
+  - Floating-button and gesture settings, plus a Quick Settings tile to start screen translation directly.
 
 #### Offline language packs (18 languages + English)
 
@@ -156,13 +182,17 @@ Chinese, Japanese, Korean, and Russian are available as translation and UI langu
 
 ### Screenshots
 
-| Home screen | Text, voice, and camera translation |
+| Home screen | Screen translation modes |
 |---|---|
-| ![Home screen and screen translation](assets/screenshots/01_home_screen_translation.png) | ![Text, voice, and camera translation modes](assets/screenshots/02_text_voice_camera_translation.png) |
+| ![Home screen and screen translation](assets/screenshots/01_home.jpg) | ![Screen translation mode settings](assets/screenshots/02_modes.jpg) |
 
-| Offline languages | Settings |
+| Text, voice, and camera translation | Settings |
 |---|---|
-| ![Available offline language packs](assets/screenshots/03_free_offline_languages.png) | ![App settings](assets/screenshots/04_clean_settings.png) |
+| ![Text, voice, and camera translation](assets/screenshots/03_text_translation.jpg) | ![App settings](assets/screenshots/04_settings.jpg) |
+
+| Offline languages | Translation engines |
+|---|---|
+| ![Available offline language packs](assets/screenshots/05_offline_languages.jpg) | ![Online translation engines](assets/screenshots/06_engines.jpg) |
 
 ### Privacy at a glance
 
