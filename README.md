@@ -1,8 +1,8 @@
 # مترجم الشاشة | Screen Translator
 
-**تطبيق أندرويد مجاني لترجمة ما يظهر على شاشتك دون مغادرة التطبيق أو اللعبة التي تستخدمها.**
+**تطبيق أندرويد مجاني لترجمة ما يظهر على شاشتك.**
 
-ترجم الشاشة كاملة أو منطقة محددة منها بزر عائم، أو ترجم النص المكتوب والصوت والنص الموجود في صور الكاميرا. يمكنك استخدام حزم اللغات دون اتصال بعد تنزيلها، أو اختيار محرك ترجمة عبر الإنترنت.
+ترجم الشاشة كاملة أو منطقة محددة بزر عائم، أو ترجم النص المكتوب والصوت والنص الموجود في صور الكاميرا. يمكنك استخدام حزم اللغات دون اتصال بعد تنزيلها، أو اختيار محرك ترجمة عبر الإنترنت.
 
 **مجاني بالكامل — بلا إعلانات أو مشتريات أو اشتراكات، وبلا حساب.**
 
@@ -16,7 +16,8 @@
 
 ## العربية
 
-هذا المستودع مخصص لمعلومات التطبيق وتنزيل ملف APK للتثبيت المباشر. لا يحتوي على ملفات المشروع أو الشيفرة الأصلية.
+
+هذا المستودع مخصص لمعلومات التطبيق وتنزيل ملف APK للتثبيت المباشر
 
 ### المميزات
 
@@ -95,7 +96,7 @@
 
 ## English
 
-**A free Android app that translates what's on your screen without leaving the app or game you're using.**
+**A free Android app that translates what's on your screen.**
 
 Translate the full screen or a selected region with a floating button, or translate typed text, voice, and text found in camera images. Use offline language packs after downloading them, or choose an online translation engine.
 
