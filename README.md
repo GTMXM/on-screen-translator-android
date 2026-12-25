@@ -49,21 +49,22 @@
   - المنطقة التلقائية: مظهر داكن، عتامة 45%، تحديث كل 0.05 ثانية.
   - إعدادات للزر العائم وإيماءاته، واختصار في لوحة الإعدادات السريعة لبدء ترجمة الشاشة مباشرة.
 
-#### حزم اللغات دون اتصال (18 لغة + الإنجليزية)
+#### لغات الترجمة دون اتصال (19 لغة)
 
 نزّل الحزم التي تحتاجها فقط، وبعدها تعمل قراءة النص والترجمة على هاتفك نفسه دون إنترنت. تعمل الإنجليزية تلقائياً مع أي لغة تنزّلها، ويمكنك البحث عن لغة وعرض المساحة المستخدمة وحذف أي حزمة في أي وقت.
 
 | اللغة | حجم الحزمة | اللغة | حجم الحزمة |
 |---|---|---|---|
-| العربية | 70MB | الإيطالية | 71MB |
-| التشيكية | 70MB | النرويجية | 43MB |
-| الدنماركية | 43MB | البولندية | 70MB |
-| الهولندية | 71MB | البرتغالية | 70MB |
-| الفنلندية | 71MB | الرومانية | 43MB |
-| الفرنسية | 71MB | السلوفاكية | 56MB |
-| الألمانية | 71MB | الإسبانية | 71MB |
-| الهنغارية | 70MB | السويدية | 43MB |
-| الإندونيسية | 42MB | التركية | 42MB |
+| الإنجليزية | تعمل تلقائياً مع أي حزمة | العربية | 70MB |
+| التشيكية | 70MB | الدنماركية | 43MB |
+| الهولندية | 71MB | الفنلندية | 71MB |
+| الفرنسية | 71MB | الألمانية | 71MB |
+| الهنغارية | 70MB | الإندونيسية | 42MB |
+| الإيطالية | 71MB | النرويجية | 43MB |
+| البولندية | 70MB | البرتغالية | 70MB |
+| الرومانية | 43MB | السلوفاكية | 56MB |
+| الإسبانية | 71MB | السويدية | 43MB |
+| التركية | 42MB | | |
 
 الصينية واليابانية والكورية والروسية متاحة لغاتِ ترجمة وواجهة، وليست ضمن حزم دون اتصال حالياً.
 
@@ -153,21 +154,22 @@ This repository provides app information and a direct-install APK. It does not c
   - Auto Region: dark appearance, 45% opacity, 0.05s refresh.
   - Floating-button and gesture settings, plus a Quick Settings tile to start screen translation directly.
 
-#### Offline language packs (18 languages + English)
+#### Offline translation languages (19 languages)
 
 Download only the packs you need; afterwards text recognition and translation run on your phone without internet. English works automatically with any language you download. Search for a language, see the storage used, and delete any pack at any time.
 
 | Language | Pack size | Language | Pack size |
 |---|---|---|---|
-| Arabic | 70MB | Italian | 71MB |
-| Czech | 70MB | Norwegian | 43MB |
-| Danish | 43MB | Polish | 70MB |
-| Dutch | 71MB | Portuguese | 70MB |
-| Finnish | 71MB | Romanian | 43MB |
-| French | 71MB | Slovak | 56MB |
-| German | 71MB | Spanish | 71MB |
-| Hungarian | 70MB | Swedish | 43MB |
-| Indonesian | 42MB | Turkish | 42MB |
+| English | Works automatically with any pack | Arabic | 70MB |
+| Czech | 70MB | Danish | 43MB |
+| Dutch | 71MB | Finnish | 71MB |
+| French | 71MB | German | 71MB |
+| Hungarian | 70MB | Indonesian | 42MB |
+| Italian | 71MB | Norwegian | 43MB |
+| Polish | 70MB | Portuguese | 70MB |
+| Romanian | 43MB | Slovak | 56MB |
+| Spanish | 71MB | Swedish | 43MB |
+| Turkish | 42MB | | |
 
 Chinese, Japanese, Korean, and Russian are available as translation and UI languages, but are not currently part of the offline packs.
 
